@@ -30,10 +30,11 @@ and explain what I did."
 
 Do not pause the job search to study forever. Apply while learning.
 
-1. **Microsoft 365 Fundamentals (MS-900)** — best quick add-on for help desk / office support
-2. **Network+** — best for NOC, desktop support, and network support
-3. **Security+** — best for SOC, cybersecurity, and federal contractor roles
-4. **ITIL Foundation** — helpful for service desk environments, but less urgent than MS-900 or Network+
+1. **Network+** — best for NOC, desktop support, and network support
+2. **Security+** — best for SOC, cybersecurity, and federal contractor roles (the new SY0-801 version launched November 17, 2026; SY0-701 retires June 11, 2027)
+3. **ITIL Foundation** — helpful for service desk environments, but less urgent than Network+
+
+Microsoft 365 Fundamentals (MS-900) used to be first on this list. Microsoft retired it on March 31, 2026, so it can no longer be taken. For a quick, low-cost Microsoft exam, look at Azure Fundamentals (AZ-900) instead.
 
 Cost, prep time, and ROI notes for each (plus bonus AZ-900/MD-102) are in
 `data/certs.json` and the interactive calculator on the Projects & Certs
