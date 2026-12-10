@@ -17,21 +17,11 @@
   ],
   "priceDisclaimer": "Prices reflect vendor list prices as of mid-2026 and tend to rise over time — budget slightly higher, and watch for student, military, or nonprofit discounts plus employer tuition reimbursement once you're hired.",
   "recommendedOrder": [
-    "Microsoft 365 Fundamentals (MS-900)",
     "Network+",
     "Security+",
     "ITIL Foundation"
   ],
   "certifications": [
-    {
-      "id": "ms-900",
-      "name": "Microsoft 365 Fundamentals (MS-900)",
-      "cost": 99,
-      "prepTime": "1-2 weeks",
-      "bestFor": "Quick credibility boost for help desk / M365-heavy roles",
-      "note": "Cheapest option here, good ROI even before you've applied widely",
-      "tier": "primary"
-    },
     {
       "id": "network-plus",
       "name": "Network+",
@@ -47,7 +37,7 @@
       "cost": 439,
       "prepTime": "6-10 weeks",
       "bestFor": "SOC, cybersecurity, federal/cleared contractor roles",
-      "note": "Often required (not just preferred) for defense-contractor-adjacent support roles",
+      "note": "Often required (not just preferred) for defense-contractor-adjacent support roles. The new version (SY0-801) launched November 17, 2026; the older SY0-701 (English) retires June 11, 2027. Check which version your study materials cover.",
       "tier": "primary"
     },
     {
@@ -57,7 +47,7 @@
       "costNote": "roughly $300-$800+, no standalone voucher — self-study or bundled training",
       "prepTime": "2-4 weeks",
       "bestFor": "Service desk / ITSM-process environments",
-      "note": "Lower urgency than MS-900 or Network+ at this stage",
+      "note": "Lower urgency than Network+ at this stage",
       "tier": "primary"
     },
     {
@@ -66,7 +56,7 @@
       "cost": 99,
       "prepTime": "1-2 weeks",
       "bestFor": "Cloud-curious candidates",
-      "note": "Cheapest cloud credential, pairs well with MS-900",
+      "note": "Cheapest cloud credential and a quick, low-cost Microsoft fundamentals exam now that MS-900 is retired",
       "tier": "bonus"
     },
     {
@@ -75,7 +65,7 @@
       "cost": 165,
       "prepTime": "4-8 weeks (needs some Intune/M365 exposure)",
       "bestFor": "After some hands-on M365/Intune experience",
-      "note": "Bigger jump than MS-900 — save for after your first IT role",
+      "note": "A big jump for a first credential — save for after your first IT role",
       "tier": "bonus"
     }
   ],
@@ -109,6 +99,19 @@
       "title": "Basic networking lab",
       "instructions": "Document the home network: router/modem, Wi-Fi name, IP address, DNS, DHCP, speed test, basic troubleshooting steps.",
       "resumeBullet": "Documented and troubleshot a home network using basic IP, DNS, DHCP, Wi-Fi, and connectivity-testing concepts."
+    }
+  ],
+  "retiredCertifications": [
+    {
+      "id": "ms-900",
+      "name": "Microsoft 365 Fundamentals (MS-900)",
+      "cost": 99,
+      "prepTime": "1-2 weeks",
+      "bestFor": "Quick credibility boost for help desk / M365-heavy roles",
+      "note": "Retired by Microsoft on March 31, 2026 and can no longer be taken. Microsoft has not named a direct replacement. Kept here for reference only.",
+      "tier": "retired",
+      "retiredOn": "2026-03-31",
+      "source": "https://learn.microsoft.com/en-us/credentials/retired-certification-exams"
     }
   ]
 }
