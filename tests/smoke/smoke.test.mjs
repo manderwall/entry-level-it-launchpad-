@@ -56,7 +56,9 @@ before(async () => {
     }
   });
   await new Promise((resolve) => server.listen(PORT, resolve));
-  browser = await chromium.launch();
+  browser = await chromium.launch({
+    ...(process.env.PLAYWRIGHT_CHROMIUM_PATH ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_PATH } : {}),
+  });
 });
 
 after(async () => {
